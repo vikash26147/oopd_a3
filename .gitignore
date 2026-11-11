@@ -1,0 +1,13 @@
+build/
+tests/tmp/
+results/snap/
+results/tmp*
+results/e_tmp_*
+snapshots/
+*.ppm
+*.exe
+__pycache__/
+/*.csv
+
+log*.txt
+*.zip
